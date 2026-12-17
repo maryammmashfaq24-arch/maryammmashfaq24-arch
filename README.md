@@ -88,6 +88,7 @@
   <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0A0A0A,100:FF4FA3&height=150&section=header&text=Learning%20by%20Building&fontSize=34&fontColor=FFFFFF&fontAlignY=52&rotate=13&animation=fadeIn" width="100%" alt="Banner"/>
 </p>
 
+
 ### GitHub Stats:
 <table>
   <tr>
@@ -103,6 +104,7 @@
     </td>
   </tr>
 </table>
+
 
 ## Activity Graph
 <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
@@ -135,6 +137,7 @@ An extensive, expert-level collection of Python programs demonstrating mastery o
   <img src="https://count.getloli.com/@:maryammmashfaq24-arch?theme=booru-twifanartsfw&padding=7&scale=1&align=top&pixelated=1&darkmode=1"  />
 </div>
 
+
 ## Let's Connect!
 <div align="center">
 *Ready to learn, build, and grow together? Let's connect!*
@@ -143,6 +146,7 @@ An extensive, expert-level collection of Python programs demonstrating mastery o
  </a>
    <a href="https://maryammmashfaq24-arch.github.io/portfolio/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=FF4FA3" alt="Portfolio" />
+     
  </a> 
  <a href="https://github.com/maryammmashfaq24-arch" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Maryam Ashfaq" />
