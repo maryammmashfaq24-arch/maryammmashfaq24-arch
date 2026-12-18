@@ -32,61 +32,53 @@
 
 ## Tech Stack & Skills
 <div align="center">
-  
-### Programming Languages:
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="70" alt="C++" />
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" alt="Python" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" alt="Java" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="70" alt="JavaScript" />
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="80" alt="SQL" />
-<img src="https://skillicons.dev/icons?i=c,dart&theme=dark" width="90" />
 
-### Computer Science Fundamentals:
-<img src="https://img.shields.io/badge/Data%20Structures-0D1117?style=for-the-badge&logo=leetcode&logoColor=00D4FF" alt="Data Structures" />
-<img src="https://img.shields.io/badge/OOP-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00D4FF" alt="OOP" />
-<img src="https://img.shields.io/badge/File%20Handling-0D1117?style=for-the-badge&logo=files&logoColor=00D4FF" alt="File Handling" />
-<img src="https://img.shields.io/badge/Problem%20Solving-0D1117?style=for-the-badge&logo=codeforces&logoColor=00D4FF" alt="Problem Solving" />
+### 💻 Programming Languages:
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" alt="Python" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="70" alt="C#" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" alt="Java" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="70" alt="JavaScript" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="70" alt="C++" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="65" height="65" />
 
-### Frontend & Mobile Development:
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="60" alt="React" />
-<img src="https://skillicons.dev/icons?i=nextjs,html,css,tailwind,flutter&theme=dark" width="300" />
+<img src="https://skillicons.dev/icons?i=c,dart" width="90" />
 
-### Backend Development:
-<img src="https://techstack-generator.vercel.app/django-icon.svg" width="40" alt="Django" />
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&theme=dark" width="230" />
+### 🌐 Frontend Development:
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" alt="React" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,redux" width="300" />
 
-### AI & Machine Learning Tools:
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,anaconda&theme=dark" width="224" />
-<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF4FA3" alt="TensorFlow" />
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=FF4FA3" alt="PyTorch" />
-<img src="https://img.shields.io/badge/Keras-0D1117?style=for-the-badge&logo=keras&logoColor=FF4FA3" alt="Keras" />
-<img src="https://img.shields.io/badge/Scikit--Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=FF4FA3" alt="Scikit-Learn" />
-<img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=FF4FA3" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=FF4FA3" alt="Pandas" />
-<img src="https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=FF4FA3" alt="OpenCV" />
-<img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=FF4FA3" alt="Jupyter" />
-<img src="https://img.shields.io/badge/Hugging%20Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=FF4FA3" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langgraph&logoColor=FF4FA3" alt="LangGraph" />
-<img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=FF4FA3" alt="LangChain" />
-<img src="https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
+### ⚙️ Backend Development:
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40" alt="Django" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="40" alt="GraphQL" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,spring,kafka,rabbitmq" width="400" />
 
-### Databases:
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="80" alt="MySQL" />
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&theme=dark" width="270" />
+### 🤖 AI & Machine Learning:
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,anaconda" width="224" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="56" alt="NumPy" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="56" alt="Pandas" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langgraph.svg" width="40" alt="LangGraph" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" width="58"  alt="Jupyter" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="40" alt="Keras" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" width="40" alt="OpenAI" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langchain.svg" width="40" alt="LangChain" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg" width="40" alt="Hugging Face" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" alt="OpenCV" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
 
-### Tools & Technologies:
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="60" alt="Docker" />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,vercel&theme=dark" width="250" />
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" alt="Streamlit" />
-<img src="https://img.shields.io/badge/Render-0D1117?style=for-the-badge&logo=render&logoColor=FF4FA3" alt="Render" />
-<img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" width="150" alt="Figma Postman Linux" />
+
+### 🗄️ Databases:
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="80" alt="MySQL" />
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,dynamodb,firebase" width="400" />
+
+### 🔧 Tools & Technologies:
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" alt="Docker" />
+<img src="https://skillicons.dev/icons?i=git,vscode,visualstudio" width="150" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="50" alt="n8n" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/streamlit.svg" width="50" alt="Streamlit" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" width="50" alt="Canva" />
+<img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" width="150" />
+
 </div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:0A0A0A,100:FF4FA3&height=150&section=header&text=Learning%20by%20Building&fontSize=34&fontColor=FFFFFF&fontAlignY=52&rotate=13&animation=fadeIn" width="100%" alt="Banner"/>
-</p>
 
 ### GitHub Stats:
 <table>
