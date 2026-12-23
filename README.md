@@ -56,7 +56,6 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" alt="OpenCV" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
 
-
 ### 🗄️ Databases:
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="80" alt="MySQL" />
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,dynamodb,firebase" width="400" />
@@ -70,6 +69,7 @@
 <img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" width="150" />
 
 </div>
+
 
 ### GitHub Stats:
 <table>
@@ -93,6 +93,7 @@
   <img src="https://count.getloli.com/@:maryammmashfaq24-arch?theme=booru-twifanartsfw&padding=7&scale=1&align=top&pixelated=1&darkmode=1"  />
 </div>
 
+
 ## Let's Connect!
 <div align="center">
 *Ready to learn, build, and grow together? Let's connect!*
@@ -110,5 +111,6 @@
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,100:0A0A0A&height=100&section=footer" />
+
 
 </div>
