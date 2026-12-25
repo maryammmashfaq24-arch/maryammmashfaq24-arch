@@ -10,16 +10,15 @@
 </p>
 </div>
 
-## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" />About Me 
+## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" />About Me
 
-> "If you want to be the best, you have to work more than the rest."
+Hi, I'm **Maryam Ashfaq**, a BS Artificial Intelligence student at **COMSATS University Islamabad, Lahore Campus**.
 
-* *Currently Learning:* Python fundamentals, Data Structures, Algorithms, and Artificial Intelligence concepts </br> 
-* *Strong In:* C++, Object-Oriented Programming, File Handling, Problem Solving </br> 
-* *Looking to Collaborate:* Beginner-friendly C++ and Python projects, AI learning projects </br> 
-* *Ask Me About:* Data Structures, C++, OOP, and console-based application development </br> 
-* *Education:* Bachelor's in Artificial Intelligence at COMSATS University Islamabad, Lahore Campus </br> 
-* *Location:* Pakistan 
+I enjoy turning ideas and coursework into working software. So far I have built desktop and console applications in **Java** and **C++**, including a JavaFX equipment rental system and a library management system.
+
+I am currently strengthening my skills in **data structures, algorithms, Python and AI**, with the goal of building intelligent solutions to real problems.
+
+I'm open to **internships** and collaborative projects where I can learn, contribute and grow.
 
 ## Tech Stack & Skills
 <div align="center">
