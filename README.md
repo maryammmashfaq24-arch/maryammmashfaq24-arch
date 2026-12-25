@@ -1,75 +1,32 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,50:FF1493,100:0A0A0A&height=220&section=header&text=Maryam%20Ashfaq&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Student%20%7C%20C%2B%2B%20Developer%20%7C%20Python%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Banner"/>
-</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,50:FF1493,100:0A0A0A&height=200&section=header&text=Maryam%20Ashfaq&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Undergraduate%20%7C%20C%2B%2B%20%7C%20Java%20%7C%20Python&descAlignY=60" width="100%" alt="Maryam Ashfaq"/></p>
 
-<p align="center">
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=maryammmashfaq24-arch&color=FF4FA3&style=for-the-badge&label=PROFILE+VIEWS">
-</a>
-<a href="https://github.com/maryammmashfaq24-arch?tab=followers"><img src="https://img.shields.io/github/followers/maryammmashfaq24-arch?label=Followers&style=social" alt="GitHub Badge"></a>
-</p>
-</div>
+**Artificial Intelligence undergraduate · COMSATS University Islamabad, Lahore Campus**
 
-## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" />About Me 
+I build practical software in C++ and Java, with a focus on object-oriented design and clean, usable programs. I am currently strengthening my foundations in data structures, algorithms, Python and AI.
 
-> "If you want to be the best, you have to work more than the rest."
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maryam-ashfaq-282610424)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF1493?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maryammmashfaq24-arch.github.io/portfolio/)
 
-- *Currently Learning:* Python fundamentals, Data Structures, Algorithms, and Artificial Intelligence concepts </br> 
-- *Strong In:* C++, Object-Oriented Programming, File Handling, Problem Solving </br> 
-- *Looking to Collaborate:* Beginner-friendly C++ and Python projects, AI learning projects </br> 
-- *Ask Me About:* Data Structures, C++, OOP, and console-based application development </br> 
-- *Education:* Bachelor's in Artificial Intelligence at COMSATS University Islamabad, Lahore Campus </br> 
-- *Location:* Pakistan 
+---
 
-## Tech Stack & Skills
-<div align="center">
+## Selected Projects
 
-### 💻 Programming Languages:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" alt="Python" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="70" alt="C#" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" alt="Java" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="70" alt="JavaScript" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="70" alt="C++" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="65" height="65" />
+| Project | Summary | Technology |
+|---|---|---|
+| [Library Management System](https://github.com/maryammmashfaq24-arch/Library-Management-System-CPP) | Menu-driven management of book records with persistent file storage | C++ |
+| [Smart Banking Loan Checker](https://github.com/maryammmashfaq24-arch/Smart-Banking-Loan-Checker) | Loan eligibility assessment based on age, income and credit score | C++ |
+| [Smart Campus Allocation Analysis](https://github.com/maryammmashfaq24-arch/CSC241_THEORY) | Object-oriented analysis with UML class and state diagrams | OOP, UML |
+| [Campus Equipment Rental](https://github.com/maryammmashfaq24-arch/CSC241-LAB-GUI-ASS3) | Two-screen desktop application with input validation and automatic discount calculation | Java, JavaFX |
 
-<img src="https://skillicons.dev/icons?i=c,dart" width="90" />
 
-### 🌐 Frontend Development:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" alt="React" />
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,redux" width="300" />
+## Technical Skills
 
-### ⚙️ Backend Development:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40" alt="Django" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="40" alt="GraphQL" />
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,spring,kafka,rabbitmq" width="400" />
+![Skills](https://skillicons.dev/icons?i=cpp,java,python,html,git,github,vscode)
 
-### 🤖 AI & Machine Learning:
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,anaconda" width="224" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="56" alt="NumPy" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="56" alt="Pandas" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langgraph.svg" width="40" alt="LangGraph" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" width="58"  alt="Jupyter" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="40" alt="Keras" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" width="40" alt="OpenAI" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langchain.svg" width="40" alt="LangChain" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg" width="40" alt="Hugging Face" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" alt="OpenCV" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
+## Currently
 
-### 🗄️ Databases:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="80" alt="MySQL" />
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,dynamodb,firebase" width="400" />
-
-### 🔧 Tools & Technologies:
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" alt="Docker" />
-<img src="https://skillicons.dev/icons?i=git,vscode,visualstudio" width="150" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="50" alt="n8n" />
-<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/streamlit.svg" width="50" alt="Streamlit" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" width="50" alt="Canva" />
-<img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" width="150" />
-
-</div>
-
+- Studying data structures, algorithms and artificial intelligence
+- Open to internships and beginner-friendly collaborative projects
 
 ### GitHub Stats:
 <table>
